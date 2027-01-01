@@ -8,6 +8,15 @@ Deux personnes travaillent sur ce jeu, chacune avec son Claude. Elles débutent 
 2. Regarde ce que l'autre est en train de faire : branches récentes (`git branch -r --sort=-committerdate`) et pull requests ouvertes. Si quelqu'un touche déjà à la même partie du jeu, préviens avant de modifier.
 3. Crée une branche pour ce travail : `git switch -c prenom/sujet-court`. Ne travaille jamais directement sur `main`.
 
+### La liste des tâches
+
+Ce qui reste à faire est dans les « Issues » de GitHub ; l'ordre conseillé est dans la tâche n° 17, « Plan pour finir le jeu ».
+
+- Avant de commencer, montre les tâches ouvertes et dis lesquelles sont déjà prises (un nom dans « Assignees »).
+- Mets le nom de la personne avec qui tu travailles sur la tâche choisie. Ne commence pas une tâche prise par l'autre sans demander.
+- Un nouveau bug ou une nouvelle idée = une nouvelle tâche, courte et en français simple.
+- Dans la pull request, écris `Closes #numéro` seulement si toute la tâche est finie et testée. Sinon, coche ce qui est fait et laisse-la ouverte.
+
 ## Pendant le travail
 
 - `index.html` est la source du jeu. Modifie-le directement, par petits remplacements ciblés.
